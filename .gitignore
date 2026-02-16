@@ -1,0 +1,7 @@
+node_modules
+.env
+.cairo-ai-rc
+cairo_modules
+cairo_lock.json
+cairo_package.json
+prompt
